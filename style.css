@@ -1,0 +1,97 @@
+body {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+
+}
+/* .box, .box2 , .box3{
+    margin: 20px;
+} */
+.box {
+    width: 550px;
+    height: 500px;
+    background-color: rgb(252, 236, 252);
+    /* margin: auto; */
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    padding: 10px;
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+select {
+    margin-top: 20px;
+}
+
+p {
+    font-size: 32px;
+}
+
+button {
+    margin-top: 10px;
+    height: 40px;
+    background-color: white;
+}
+
+.box2 {
+    /* margin-top: 50px; */
+    width: 550px;
+    height: 500px;
+    background-color: rgb(179, 204, 236);
+    /* margin-left: auto;
+    margin-right: auto; */
+    text-align: center;
+    padding: 20px;
+    overflow: auto;
+
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+/* task 3 css */
+.box3 {
+    padding: 20px;
+    width: 550px;
+    height: 500px;
+    background-color: rgb(255, 204, 204);
+    /* margin-left: auto;
+    margin-right: auto; */
+    text-align: center;
+    overflow: auto;
+
+}
+
+/* task 3 css done */
+/* task 4 css */
+.box4 {
+    margin-top: 10px;
+    padding: 20px;
+    width: 550px;
+    height: 500px;
+    background-color: rgb(210, 250, 211);
+    text-align: center;
+    overflow: auto;
+
+}
+
+.box5 {
+    margin-top: 10px;
+    padding: 20px;
+    width: 550px;
+    height: 500px;
+    background-color: rgb(244, 221, 250);
+    /* margin-left: auto;
+    margin-right: auto; */
+    text-align: center;
+    overflow: auto;
+
+}

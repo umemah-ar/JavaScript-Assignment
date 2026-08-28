@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Assignment 3</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- part 1 -->
+    <div class="box">
+        <h1>Temperature Coversion</h1>
+        <input type="text" id="input" placeholder="Enter here">
+        <br>
+        <select id="conversion">
+            <option value="">Select Conversion Method</option>
+            <option value="celFah" id="celFah">Celsius to Fahrenhiet</option>
+            <option value="Fahcel" id="Fahcel">Fahrenhiet to Celsius</option>
+        </select>
+        <br>
+        <button onclick="convert()">Convert</button>
+        <p id="result"></p>
+
+    </div>
+    <!-- part 1 ended -->
+    <!-- part 2 -->
+    <div class="box2">
+        <h1>Students Marks Calculator</h1>
+        <form id="marksForm">
+            <label for="maths">Maths Marks</label>
+            <input type="text" name="maths" placeholder="enter your marks" class="marksInput" id="maths" required>
+            <br>
+            <br>
+            <label for="eng">English Marks</label>
+            <input type="text" name="eng" placeholder="enter your marks" class="marksInput" id="eng" required>
+            <br>
+            <br>
+            <label for="phy">Physics Marks</label>
+            <input type="text" name="phy" placeholder="enter your marks" class="marksInput" id="phy" required>
+            <br>
+            <br>
+            <label for="chem">Chemistry Marks</label>
+            <input type="text" name="chem" placeholder="enter your marks" class="marksInput" id="chem" required>
+
+            <br>
+            <br>
+            <label for="pst">Pakistan Studies Marks</label>
+            <input type="text" name="pst" placeholder="enter your marks" class="marksInput" id="pst" required>
+
+            <br>
+            <br>
+            <button type="submit" id="resultmarks">submit</button>
+        </form>
+        <div id="output"></div>
+    </div>
+    <!-- part 2 ended -->
+    <!-- part 3 -->
+    <div class="box3">
+        <h1>Table Page</h1>
+        <label for="tableOf">Table</label><br>
+        <input type="text" placeholder="enter any number" id="tableOf" name="tableOf">
+        <button onclick="table()">Start The Table</button>
+        <p id="tableResult"></p>
+    </div>
+    <!-- part 3 ended -->
+    <!-- part 4  -->
+    <div class="box4">
+        <h1>Even/Odd & Prime Number Checker</h1>
+        <input type="text" id="number" placeholder="Enter a number">
+        <br><br>
+        <button onclick="checkNumber()">Check</button>
+        <p id="resultTwo"></p>
+    </div>
+    <div class="box5">
+        <h1>Dynamic Theme Changer</h1>
+
+        <button onclick="lightMode()">Light Mode</button>
+        <button onclick="darkMode()">Dark Mode</button>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
